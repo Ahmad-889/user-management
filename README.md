@@ -1,59 +1,104 @@
-# UserManagement
+# 👥 Angular User Management App  
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+A modern **User Management Application** built with **Angular 19** using **standalone components** and a **service-driven architecture**.  
+It features **user listing, adding, editing, and deleting**, with a clean and responsive UI — a perfect CRUD-style Angular demo project.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🌐 Live Demo  
+
+👉 [Click here to view the app](https://ahmad-889.github.io/user-management/)  
+
+---
+
+## 🎯 What I Built  
+
+This project is structured with **standalone components** for each part of the app and a **User Service** that handles data fetching, state management, and CRUD operations.  
+
+Here’s the breakdown:
+
+* ✅ `UsersComponent`: Fetches and displays the list of users  
+* ✅ `UsercardComponent`: Shows each user’s details with edit/delete actions  
+* ✅ `UserformComponent`: Add new users using a simple form  
+* ✅ `UserService`: Handles fetching, adding, editing, and deleting users  
+* ✅ Fully responsive design, mobile-friendly, and styled with SCSS  
+
+---
+
+## 💡 Key Features  
+
+* 📋 **User list** fetched from JSONPlaceholder API  
+* ➕ **Add new user** with form validation  
+* ✏️ **Edit user** details with a modal  
+* ❌ **Delete user** directly from the list  
+* 📱 Fully responsive UI for desktop & mobile  
+* 🎨 Clean, minimal design  
+
+---
+
+## 🧱 Technologies Used  
+
+* Angular 19 (Standalone Components)  
+* TypeScript  
+* SCSS (Responsive UI)  
+
+---
+
+## 📸 Screenshot  
+
+![User Management App](public/Screenshot.png)  
+
+---
+
+## 📁 Project Structure  
+
+
+
+```
+src/
+└── app/
+├── components/
+│ ├── users/
+│ │ ├── users.component.ts # Fetch and display users
+│ │ ├── users.component.html
+│ │ └── users.component.scss
+│ ├── usercard/
+│ │ ├── usercard.component.ts # Each user card (view, edit, delete)
+│ │ ├── usercard.component.html
+│ │ └── usercard.component.scss
+│ └── userform/
+│ ├── userform.component.ts # Add new user form
+│ ├── userform.component.html
+│ └── userform.component.scss
+├── models/
+│ └── user.model.ts # User model
+├── services/
+│ └── user.service.ts # Handles CRUD & state
+└── app.component.ts # Root component
+
+```
+
+## 🚀 Running the Project
+
+Install Angular CLI if you haven't:
 
 ```bash
+npm install -g @angular/cli
+```
+
+Install dependencies and serve:
+
+```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Visit `http://localhost:4200` to see the custom directives in action.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🔗 Author
+Made with ❤️ by
+Muhammad Ahmad
 
-```bash
-ng generate component component-name
-```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
