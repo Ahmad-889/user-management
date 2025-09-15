@@ -34,6 +34,7 @@ Here’s the breakdown:
 * 📱 Fully responsive UI for desktop & mobile  
 * 🎨 Clean, minimal design  
 
+
 ---
 
 ## 🧱 Technologies Used  
@@ -51,8 +52,6 @@ Here’s the breakdown:
 ---
 
 ## 📁 Project Structure  
-
-
 
 ```
 src/
@@ -78,6 +77,7 @@ src/
 
 ```
 
+
 ## 🚀 Running the Project
 
 Install Angular CLI if you haven't:
@@ -94,11 +94,8 @@ ng serve
 ```
 
 Visit `http://localhost:4200` to see the custom directives in action.
-
 ---
 
 ## 🔗 Author
 Made with ❤️ by
 Muhammad Ahmad
-
-
