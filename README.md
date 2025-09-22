@@ -13,6 +13,7 @@ It features **user listing, adding, editing, and deleting**, with a clean and re
 
 ## 🎯 What I Built  
 
+
 This project is structured with **standalone components** for each part of the app and a **User Service** that handles data fetching, state management, and CRUD operations.  
 
 Here’s the breakdown:
@@ -33,7 +34,6 @@ Here’s the breakdown:
 * ❌ **Delete user** directly from the list  
 * 📱 Fully responsive UI for desktop & mobile  
 * 🎨 Clean, minimal design  
-
 
 ---
 
@@ -87,7 +87,6 @@ npm install -g @angular/cli
 ```
 
 Install dependencies and serve:
-
 ```bash
 npm install
 ng serve
@@ -96,6 +95,10 @@ ng serve
 Visit `http://localhost:4200` to see the custom directives in action.
 ---
 
+
+
 ## 🔗 Author
 Made with ❤️ by
 Muhammad Ahmad
+
+
